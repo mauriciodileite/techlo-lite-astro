@@ -54,6 +54,10 @@ Autor: Maurício Leite
 - **URL**: https://mauricioleite.com.br/blog/como-fazer-video-de-motion-com-ia/
 - **Resumo**: Como montar um estúdio e segundo cérebro para vídeo e motion design com IA utilizando Claude Code, Mem0 e Neo4j. Demonstra a adaptação da estrutura do modelo Estúdio de IA e do Palácio Mental (criados por Jeferson de Lima / @jefao.ai e Clube do Motion), a substituição do ai-memory pelo Mem0, catalogação em grafo de 131 referências por estilo, criador e técnicas, e fluxo leve de prévias por folha de contato e Remotion sem reter gigabytes de vídeos pesados no computador.
 
+### 1.12 Creator Marketing Hub no Meta Ads: Como Encontrar Criadores e Rodar Anúncios de Parceria
+- **URL**: https://mauricioleite.com.br/blog/creator-marketing-hub-meta-ads-como-usar/
+- **Resumo**: Tutorial passo a passo dentro do Gerenciador de Negócios da Meta (Central Creator Marketing / Creator Marketing Hub) explicando como configurar objetivo, plataforma (Instagram/Facebook), visibilidade, oferta fixa, filtros de criadores (faixa de seguidores, gênero, idioma, público-alvo), entregáveis UGC (Stories, Posts, Reels), pagamento direto fora da plataforma, permissão para turbinar anúncios (Partnership Ads) e uso da aba Tendências.
+
 ---
 
 ## 2. Serviços e Implementações de IA
