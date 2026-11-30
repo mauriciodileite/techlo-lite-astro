@@ -258,6 +258,7 @@ const formattedRelatedPosts = relatedRaw.map((p, idx) => {
                 prose-thead:border-b prose-thead:border-white/15 prose-thead:text-white
                 prose-th:p-3.5 prose-th:font-semibold prose-th:text-white prose-th:bg-[#161616]
                 prose-td:p-3.5 prose-td:border-b prose-td:border-white/5 prose-td:text-[#D4D4D4]
+                prose-img:rounded-2xl prose-img:border prose-img:border-white/10 prose-img:mx-auto
                 prose-hr:my-10 prose-hr:border-white/10"
             >
               <Content components={shortcodes} />
@@ -470,6 +471,10 @@ const formattedRelatedPosts = relatedRaw.map((p, idx) => {
   }
 
   #blog-reading-area.reading-mode-light article.prose hr {
+    border-color: #E3E3E3 !important;
+  }
+
+  #blog-reading-area.reading-mode-light article.prose img {
     border-color: #E3E3E3 !important;
   }
 
