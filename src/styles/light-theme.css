@@ -521,6 +521,24 @@ html.light-theme #faq details p {
   border-top-color: rgba(255, 255, 255, 0.15) !important;
 }
 
+/* Garante texto branco dentro da FAQ mesmo quando ela estiver dentro de #blog-reading-area article.prose */
+html.light-theme #blog-reading-area #faq details,
+html.light-theme #blog-reading-area #faq details p,
+html.light-theme #blog-reading-area #faq details li,
+html.light-theme #blog-reading-area #faq details strong {
+  color: #FFFFFF !important;
+}
+
+html.light-theme #blog-reading-area #faq details a {
+  color: #00A39E !important;
+}
+
+html.light-theme #blog-reading-area #faq details code:not(pre code) {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #00A39E !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
 /* ==========================================================================
    6. BLOG (Índice /blog e Artigo /blog/[single])
    ========================================================================== */
