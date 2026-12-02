@@ -18,6 +18,7 @@ Maurício Leite é especialista em Inteligência Artificial, Engenharia de Softw
 - [Como Fazer Vídeo de Motion com IA](https://mauricioleite.com.br/blog/como-fazer-video-de-motion-com-ia/): Como montar um segundo cérebro para motion design e edição com Claude Code, Mem0 e Neo4j, catalogando 131 referências sem deixar vídeo pesado no computador.
 - [Meta Ads e IA: Otimização de Orçamento, ROAS e Geração de Leads](https://mauricioleite.com.br/blog/meta-ads-ia-orcamento-google-roas-margem-reels-reddit-leads/): Estratégias de escala de mídia paga orientadas por IA.
 - [Creator Marketing Hub no Meta Ads: Como Encontrar Criadores e Rodar Anúncios de Parceria](https://mauricioleite.com.br/blog/creator-marketing-hub-meta-ads-como-usar/): Passo a passo completo na Central Creator Marketing para criar campanhas com oferta fixa, filtrar criadores e solicitar permissão de anúncios de parceria.
+- [Como Editar Reel de Chaveamento com IA: Claude, Remotion e ElevenLabs](https://mauricioleite.com.br/blog/como-editar-reel-de-chaveamento-com-ia/): Bastidores, erros e acertos ao automatizar a edição de um reel em formato mata-mata usando Claude, Remotion, ElevenLabs, ffmpeg, yt-dlp, Apify e Neo4j.
 
 ## Páginas e Serviços
 
