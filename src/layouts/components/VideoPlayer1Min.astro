@@ -13,6 +13,7 @@ interface Props {
   badgeText?: string;
   title?: string;
   durationText?: string;
+  playButtonText?: string;
   aspectRatio?: "9/16" | "16/9";
 }
 
@@ -23,6 +24,7 @@ const {
   badgeText = "Vídeo Explicativo • 1 Minuto",
   title = "Entenda em 60 segundos como funciona",
   durationText = "01:00 min",
+  playButtonText = "Assistir Resumo",
   aspectRatio = "16/9"
 } = Astro.props;
 
@@ -81,7 +83,7 @@ const isVertical = aspectRatio === "9/16";
               </svg>
             </div>
             <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white tracking-wide shadow-lg backdrop-blur-sm group-hover/player:border-[#00A39E] transition-colors font-instrument">
-              Assistir Resumo ({durationText.replace(" min", "")})
+              {playButtonText} ({durationText.replace(" min", "")})
             </span>
           </div>
         </div>
