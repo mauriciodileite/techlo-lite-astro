@@ -62,6 +62,10 @@ Autor: Maurício Leite
 - **URL**: https://mauricioleite.com.br/blog/como-editar-reel-de-chaveamento-com-ia/
 - **Resumo**: Bastidores completos da produção e edição automatizada de um reel em formato de chaveamento mata-mata (16 opções) para Instagram usando Claude, Remotion, voz Nina do ElevenLabs (Eleven v4), ffmpeg (`silencedetect`), yt-dlp, Apify e Neo4j. Detalha erros reais como alucinação de repetições no Whisper, falhas de enquadramento, render de 33 minutos e criação da skill `editar-reels-chaveamento`.
 
+### 1.14 Como Fiz o Claude Criar Campanha no Google Ads: Do MCP que Só Lia até a API Direta
+- **URL**: https://mauricioleite.com.br/blog/como-fazer-claude-criar-campanha-google-ads-api/
+- **Resumo**: Guia técnico e relato prático mostrando por que o MCP oficial do Google Ads limita-se à leitura (`search`), como configurar autenticação via conta de serviço (IAM no Google Cloud Console, sem token de desenvolvedor) e usar a biblioteca oficial Python `google-ads` com o Claude Code para criar orçamento e campanha pausada de teste, além de análise do Cloudflare Code Mode e FAQ.
+
 ---
 
 ## 2. Serviços e Implementações de IA
